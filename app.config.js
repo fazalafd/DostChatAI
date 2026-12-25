@@ -3,7 +3,7 @@ const DISTRIBUTION = process.env.EXPO_PUBLIC_DISTRIBUTION === 'googlePlay' ? 'go
 
 module.exports = {
     expo: {
-        name: IS_DEV ? 'ChatterUI (DEV)' : 'ChatterUI',
+        name: IS_DEV ? 'Dost Chat AI (DEV)' : 'Dost Chat AI',
         newArchEnabled: true,
         slug: 'ChatterUI',
         version: '0.11.0-beta2',
@@ -84,18 +84,18 @@ module.exports = {
                     'android:largeHeap': true,
                 },
             ],
-            ['@vali98/react-native-process-text', { label: 'Ask In ChatterUi' }],
+            ['@vali98/react-native-process-text', { label: 'Ask In Dost Chat AI' }],
             [
                 'expo-camera',
                 {
-                    cameraPermission: 'Allow ChatterUI to access your camera',
+                    cameraPermission: 'Allow Dost Chat AI to access your camera',
                 },
             ],
             ['expo-sqlite', { withSQLiteVecExtension: false }],
             [
                 'expo-image-picker',
                 {
-                    photosPermission: 'ChatterUI requires image permissions for vision models',
+                    photosPermission: 'Dost Chat AI requires image permissions for vision models',
                     colors: {
                         cropToolbarColor: '#000000',
                     },
@@ -111,7 +111,7 @@ module.exports = {
                 {
                     enableBackgroundPlayback: true,
                     recordAudioAndroid: true,
-                    microphonePermission: 'Allow ChatterUI to access your microphone',
+                    microphonePermission: 'Allow Dost Chat AI to access your microphone',
                 },
             ],
             'expo-localization',
