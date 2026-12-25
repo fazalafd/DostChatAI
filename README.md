@@ -1,3 +1,11 @@
+# Dost Chat AI
+
+**Dost Chat AI** is a rebranded fork of [ChatterUI](https://github.com/Vali-98/ChatterUI) by Vali-98, for running LLMs locally on mobile or connecting to your own API providers. All original code credit goes to the ChatterUI author. Licensed under AGPL-3.0 (see LICENSE).
+
+Releases: `v1.0.0-original` = original ChatterUI code/name/icon; `v1.0.0-dost` = Dost Chat AI name/icon, same package ID so it installs as an update.
+
+---
+
 # ChatterUI - A simple app for LLMs
 
 ChatterUI is a native mobile frontend for LLMs.
